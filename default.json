@@ -3,6 +3,10 @@
   "extends": ["config:base", ":timezone(Asia/Tokyo)", ":automergeMinor", "schedule:nonOfficeHours"],
   "npmrc": "@avita-co-jp:registry=https://npm.pkg.github.com/",
   "rebaseWhen": "conflicted",
+  "gitIgnoredAuthors": [
+    "29139614+renovate[bot]@users.noreply.github.com",
+    "189943142+avita-bot[bot]@users.noreply.github.com"
+  ],
   "patch": {
     "additionalBranchPrefix": "patch/"
   },
