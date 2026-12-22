@@ -45,6 +45,7 @@
     // patch は広くまとめて自動マージ
     // -----------------------------
     {
+      matchManagers: ["!github-actions"],
       matchUpdateTypes: ["patch"],
       groupName: "patch-all",
       automerge: true,
@@ -60,6 +61,7 @@
     // digest / pinDigest 更新はまとめて自動マージ
     // -----------------------------
     {
+      matchManagers: ["!github-actions"],
       matchUpdateTypes: ["digest", "pinDigest"],
       groupName: "digest-all",
       automerge: true,
@@ -75,6 +77,7 @@
     // minor：UI 影響"少"のスタックは週末にバッチでまとめる
     // ------------------------------------------------------------
     {
+      matchManagers: ["!github-actions"],
       matchUpdateTypes: ["minor"],
       excludePackageNames: [
         // 下の「UI影響"大"」グループで扱うものは除外
@@ -104,6 +107,7 @@
     // minor：UI 影響"大"のライブラリは個別でPRを出す
     // ------------------------------------------------------------
     {
+      matchManagers: ["!github-actions"],
       matchUpdateTypes: ["minor"],
       matchPackageNames: [
         "react",
@@ -142,6 +146,7 @@
     // major は自動マージしない
     // ------------------------------------------------------------
     {
+      matchManagers: ["!github-actions"],
       matchUpdateTypes: ["major"],
       automerge: false,
       autoApprove: true,
